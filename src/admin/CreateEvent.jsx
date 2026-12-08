@@ -94,7 +94,7 @@ function CreateEvent() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8000/api/createEvent",
+        "https://campus-connect-backend-t15z.onrender.com/api/createEvent",
         formData
       );
 
