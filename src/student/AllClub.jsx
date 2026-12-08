@@ -18,7 +18,7 @@ function AllClub() {
     setError("");
 
     const res = await axios.get(
-      "http://localhost:8000/club/allClub"
+      "https://campus-connect-backend-t15z.onrender.com/allClub"
     );
 
     console.log("API Response:", res.data);
@@ -59,7 +59,7 @@ function AllClub() {
 
     const imageName = image.split(/[\\/]/).pop();
 
-    return `http://localhost:8000/clubs/${imageName}`;
+    return `https://campus-connect-backend-t15z.onrender.com/clubs/${imageName}`;
   };
 
   return (
