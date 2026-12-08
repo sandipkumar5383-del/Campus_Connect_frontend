@@ -23,7 +23,7 @@ function ViewClub() {
   const getImageUrl = (image) => {
     if (!image) return "";
     if (image.startsWith("http")) return image;
-    if (image.startsWith("/")) return `http://localhost:8000${image}`;
+    if (image.startsWith("/")) return `https://campus-connect-backend-t15z.onrender.com${image}`;
     return `http://localhost:8000/clubs/${image}`;
   };
 
@@ -33,7 +33,7 @@ function ViewClub() {
       setLoading(true);
 
       const res = await axios.get(
-        `http://localhost:8000/club/viewClub/${id}`
+        `https://campus-connect-backend-t15z.onrender.com/club/viewClub/${id}`
       );
 
       setClub(res.data.club || res.data);
@@ -114,7 +114,7 @@ function ViewClub() {
       setActionLoading(true);
 
       const res = await axios.delete(
-        `http://localhost:8000/club/leaveClub/${id}`,
+        `https://campus-connect-backend-t15z.onrender.com/club/leaveClub/${id}`,
         {
           data: { userId, role }
         }
@@ -157,7 +157,7 @@ function ViewClub() {
       setActionLoading(true);
 
       const res = await axios.delete(
-        `http://localhost:8000/club/deleteClub/${id}`,
+        `https://campus-connect-backend-t15z.onrender.com/club/deleteClub/${id}`,
         {
           data: {
             userId,
