@@ -14,7 +14,7 @@ function RegisteredStudents() {
   useEffect(() => {
     axios
       .get(
-        `http://localhost:8000/api/registeredStudents/${eventId}`
+        `https://campus-connect-backend-t15z.onrender.com/api/registeredStudents/${eventId}`
       )
       .then((res) => {
         setStudents(res.data.students || []);
@@ -29,7 +29,7 @@ function RegisteredStudents() {
       .finally(() => setLoading(false));
 
     axios
-      .get("http://localhost:8000/api/allEvent")
+      .get("https://campus-connect-backend-t15z.onrender.com/api/allEvent")
       .then((res) => {
         const event = res.data.find((item) => item._id === eventId);
         if (event) setEventTitle(event.title);
