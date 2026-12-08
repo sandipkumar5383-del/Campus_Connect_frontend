@@ -5,13 +5,13 @@ function AllEvent() {
   const [events, setEvents] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/allEvent").then((res) => {
+    axios.get("https://campus-connect-backend-t15z.onrender.com/api/allEvent").then((res) => {
       setEvents(res.data);
     });
   }, []);
   const role = localStorage.getItem("role");
   const deleteEvent = (id) => {
-    axios.delete(`http://localhost:8000/api/deleteEvent/${id}`).then((res) => {
+    axios.delete(`https://campus-connect-backend-t15z.onrender.com/api/deleteEvent/${id}`).then((res) => {
       alert(res.data.message);
       location.reload();
     })
@@ -69,7 +69,7 @@ function AllEvent() {
               <td>{events.venue}</td>
               <td>{events.organizer}</td>
               <td>
-                <img src={`http://localhost:8000/${events.image}`} alt="event" height={"100px"} width={"100px"} />
+                <img src={`https://campus-connect-backend-t15z.onrender.com/${events.image}`} alt="event" height={"100px"} width={"100px"} />
                 
               </td>
               <td>{events.maxParticipants}</td>
