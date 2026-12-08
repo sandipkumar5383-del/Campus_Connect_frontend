@@ -25,7 +25,7 @@ function Login({ handleIsloggedin, handleRole }) {
 
     try {
       const res = await axios.post(
-        "http://localhost:8000/api/loginUser",
+        "https://campus-connect-backend-t15z.onrender.com/api/loginUser",
         formData
       );
 
