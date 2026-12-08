@@ -10,7 +10,7 @@ function AllFaculty() {
   const [updatingId, setUpdatingId] = useState(null);
   const [error, setError] = useState("");
 
-  const API = "http://localhost:8000";
+  const API = "https://campus-connect-backend-t15z.onrender.com";
 
   const fetchFaculty = async () => {
     try {
