@@ -485,7 +485,7 @@ function AllPosts() {
                                 {/* POST IMAGE */}
                                 {post.file && post.fileType === "image" && (
                                     <img
-                                        src={`http://localhost:8000/posts/${post.file}`}
+                                        src={`https://campus-connect-backend-t15z.onrender.com/posts/${post.file}`}
                                         alt="Post"
                                         style={styles.postImage}
                                     />
@@ -494,7 +494,7 @@ function AllPosts() {
                                 {/* POST PDF */}
                                 {post.file && post.fileType === "pdf" && (
                                     <a
-                                        href={`http://localhost:8000/posts/${post.file}`}
+                                        href={`https://campus-connect-backend-t15z.onrender.com/posts/${post.file}`}
                                         target="_blank"
                                         rel="noreferrer"
                                         style={styles.pdfLink}
