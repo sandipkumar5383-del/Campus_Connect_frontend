@@ -9,7 +9,7 @@ function AllUser() {
   const [loading, setLoading] = useState(true);
   const [updatingId, setUpdatingId] = useState(null);
 
-  const API = "http://localhost:8000";
+  const API = "https://campus-connect-backend-t15z.onrender.com";
 
   const fetchUsers = async () => {
     try {
