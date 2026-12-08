@@ -135,7 +135,7 @@ function CreateClub() {
         : {};
 
       const response = await axios.post(
-        "http://localhost:8000/club/createClub",
+        "https://campus-connect-backend-t15z.onrender.com/club/createClub",
         data,
         config
       );
