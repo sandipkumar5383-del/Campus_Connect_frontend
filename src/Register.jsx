@@ -36,7 +36,7 @@ function Register() {
 
     try {
       const response = await axios.post(
-        "https://campus-connect-backend-t15z.onrender.com//api/createUser",
+        "https://campus-connect-backend-t15z.onrender.com/api/createUser",
         formData
       );
 
