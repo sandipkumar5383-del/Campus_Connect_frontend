@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import socket from "../socket/socket.js";
 
-const API = "http://localhost:8000";
+const API = "https://campus-connect-backend-t15z.onrender.com";
 
 function StudentClubChat() {
     const userId = localStorage.getItem("userid");
